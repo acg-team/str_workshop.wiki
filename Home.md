@@ -2,6 +2,7 @@ Welcome to the str_workshop wiki!
 
 
 **Short Tandem Repeats: Variation, Evolution and Cancer **
+
 **What are short tandem repeats?**
 Short tandem repeats (STRs), stretches of repetitive DNA elements emerge as one of the major missing links in heritability and disease. STRs are short (1-6 base pair long) DNA tracks repeating 5 to 50 times in a tandem fashion. They are common in the human genome, contributing about 3%, a larger proportion than the entire sum of the protein coding sequences. STR change copy number 10−3 to 10−5 per cell division. Most such mutations result from replication slippage that escaped the proofreading of mismatch repair systems, providing a dynamic source of genetic and phenotypic variation. They have mutation rates at least 1000 times more often than that of SNPs. This extreme polymorphism posed significant obstacles in sequencing of STRs, which are overcome only recently by STR-compatible genotyping algorithms and PCR-free sequencing technologies. 
 
