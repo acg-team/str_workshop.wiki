@@ -29,3 +29,16 @@ You are the bioinformatician in a cancer research group studying STRs surroundin
 
 Which gene set presents a depletion around STRs? 
 To be more accurate in your answer, what do you need take into account?
+
+
+## Some tips
+
+•	What is a bed file? See [here](https://www.ensembl.org/info/website/upload/bed.html)
+
+•	To identify STRs surrounding cancer genes, use [window function in bedtools](http://bedtools.readthedocs.io/en/latest/content/tools/window.html)
+
+•	To install [bedtools](http://bedtools.readthedocs.io/en/latest/content/installation.html)
+
+•	To compare the distances, use Wilcoxon test in R
+•	Human chromosomes can be found [here](http://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/)
+
